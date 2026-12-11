@@ -1,71 +1,70 @@
-<p align="center">
-    <img src="assets/images/geek.png" alt="Geek Image" width="300" />
-</p>
+# Gaurav Nadkarni
 
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Gaurav
-==============================================================================================================================
+**Software Architect & Independent Consultant**  
+Systems Integration · Legacy Systems · AI Solutions
 
-Full stack developer
---------------------
+[Website](https://gauravnadkarni.com) · [LinkedIn](https://www.linkedin.com/in/gauravnadkarni/) · [Medium](https://medium.com/@nadkarnigaurav) · [Email](mailto:me@gauravnadkarni.com)
 
-* 🌍  I'm based in Goa, India
-* ✉️  You can contact me at [nadkarnigaurav@gmail.com](mailto:nadkarnigaurav@gmail.com)
+---
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=gauravnadkarni" alt="gauravnadkarni" /></a> </p>
+## About me
 
-### Skills
+I'm a software architect and independent consultant with 15+ years of software engineering experience. My work focuses on connecting disparate systems, automating business workflows and designing reliable software solutions.
 
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode.svg" width="36" height="36" alt="VS Code" /></a><a href="https://www.vim.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vim.svg" width="36" height="36" alt="Vim" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a><a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg" width="36" height="36" alt="NextJs" /></a><a href="https://jquery.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/jquery-colored.svg" width="36" height="36" alt="JQuery" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a><a href="https://mui.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/materialui-colored.svg" width="36" height="36" alt="Material UI" /></a><a href="https://redux.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/redux-colored.svg" width="36" height="36" alt="Redux" /></a><a href="https://vitejs.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vite-colored.svg" width="36" height="36" alt="Vite" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a><a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg" width="36" height="36" alt="Express" /></a><a href="https://graphql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/graphql-colored.svg" width="36" height="36" alt="GraphQL" /></a><a href="https://docs.nestjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nestjs-colored.svg" width="36" height="36" alt="NestJS" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a><a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aws-colored.svg" width="36" height="36" alt="Amazon Web Services" /></a><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" /></a><a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="36" height="36" alt="Linux" /></a>
-</p>
+I've worked across enterprise integrations, SaaS platforms, legacy systems and event-driven applications, taking solutions from requirements and architecture through implementation and production support. I'm also building AI-enabled applications, agents and integrations that connect AI capabilities with existing business systems.
 
-<b>My GitHub Stats</b>
+## Areas of expertise
 
-<a href="http://www.github.com/gauravnadkarni"><img src="https://github-readme-stats.vercel.app/api?username=gauravnadkarni&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="gauravnadkarni's GitHub stats" /></a>
+| Area | Focus |
+| :--- | :--- |
+| Systems integration | REST, SOAP, GraphQL, webhooks, bidirectional synchronization and data mapping |
+| Software architecture | API design, integration architecture, modular services and event-driven systems |
+| Legacy systems | Connecting existing applications with modern platforms and APIs |
+| Workflow automation | Business process automation, asynchronous processing, retries and monitoring |
+| AI solutions | AI agents, tool calling, RAG and Model Context Protocol (MCP) |
 
-<a href="http://www.github.com/gauravnadkarni"><img src="https://github-readme-streak-stats.herokuapp.com/?user=gauravnadkarni&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+## Selected professional experience
 
-<a href="https://github.com/gauravnadkarni" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gauravnadkarni&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+- **Enterprise imaging workflow automation** — Architected and implemented an end-to-end integration connecting a service management platform, custom business applications, a legacy file server and a digital asset management system.
+- **SaaS platform integrations** — Implemented bidirectional synchronization between issue tracking and service management platforms, and between learning management and work management platforms.
+- **E-commerce integration** — Connected an online storefront with an internal CRM to synchronize products, orders and customers.
+- **Real-time distributed systems** — Contributed to a live audience engagement platform supporting over one million concurrent users.
 
+## Technical toolkit
 
-<b>My Published Articles</b>
+| Category | Technologies |
+| :--- | :--- |
+| Languages | TypeScript, JavaScript, Python, SQL |
+| Backend & APIs | Node.js, NestJS, Express, REST, SOAP, GraphQL |
+| Frontend | React, Next.js, Tailwind CSS |
+| Data & messaging | PostgreSQL, MySQL, MongoDB, Redis, Kafka |
+| Infrastructure | AWS, Docker, Kubernetes, Linux |
+| AI development | LLM APIs, AI agents, RAG, MCP |
+
+## Current engineering focus
+
+- Reusable foundations for reliable systems integration projects.
+- AI agents connected to business applications and external tools.
+- Practical AI automation with human oversight, observability and failure handling.
+
+[Explore my repositories](https://github.com/gauravnadkarni?tab=repositories)
+
+## Technical writing
+
 <!-- BLOG-POSTS-START -->
-<div>
-    <div style="display:flex;border:1px solid #C0C0C0;margin:5px;">
-        <div style="padding:5px;">
-            <img src="https://cdn-images-1.medium.com/max/1024/1*swNsK66VG43atTD_tqOMMw.png" alt="blog image" width="150" height="100">
-        </div>
-        <div style="padding:5px;">
-            <div>
-                <a style="color:white;font-weight:bold;" href="https://medium.com/@nadkarnigaurav/chrome-extension-development-develop-minimal-app-with-typescript-react-tailwind-css-and-webpack-52c9d82d4d25?source=rss-9032e6d6b70------2" target="_blank">
-                    Chrome Extension Development — Develop minimal app with TypeScript, React, Tailwind CSS and Webpack
-                </a>
-            </div>
-            <div>
-                <div>Mon, 23 Dec 2024 15:22:52 GMT</div>
-            </div>
-        </div>
-    </div><div style="display:flex;border:1px solid #C0C0C0;margin:5px;">
-        <div style="padding:5px;">
-            <img src="https://cdn-images-1.medium.com/max/1024/1*Ah5A61sX2hN3z9Joq9ZN_g.png" alt="blog image" width="150" height="100">
-        </div>
-        <div style="padding:5px;">
-            <div>
-                <a style="color:white;font-weight:bold;" href="https://medium.com/@nadkarnigaurav/step-into-chrome-extension-development-easy-setup-with-typescript-and-webpack-01423770b02e?source=rss-9032e6d6b70------2" target="_blank">
-                    Step Into Chrome Extension Development: Easy Setup with TypeScript and Webpack
-                </a>
-            </div>
-            <div>
-                <div>Wed, 11 Dec 2024 11:10:54 GMT</div>
-            </div>
-        </div>
-    </div>
-</div>
+- [What I Learned Building My First MCP Server From Scratch](https://medium.com/javascript-in-plain-english/what-i-learned-building-my-first-mcp-server-from-scratch-6e53e268453a)
+- [How I Built a Flexible Data Migration System Using the Pipes and Filters Pattern](https://medium.com/@nadkarnigaurav/how-i-built-a-flexible-data-migration-system-using-the-pipes-and-filters-pattern-32f10ea49221?sharedUserId=nadkarnigaurav)
+- [How to Ghost Your Data: Implementing Soft Deletes in Prisma](https://medium.com/@nadkarnigaurav/how-to-ghost-your-data-implementing-soft-deletes-in-prisma-acb5e5a45fe0)
+- [Building Background Jobs with Supabase Queues](https://medium.com/javascript-in-plain-english/implementing-message-queues-with-supabase-a-practical-example-6d387e4ca13a?sharedUserId=nadkarnigaurav)
 <!-- BLOG-POSTS-END -->
 
+[More articles on Medium](https://medium.com/@nadkarnigaurav)
 
-### Socials
+## Working with me
 
-<p align="left"> <a href="https://www.github.com/gauravnadkarni" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/gauravnadkarni" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a></p>
+I work with businesses and engineering teams through two types of engagements:
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=gauravnadkarni&label=Profile%20views&color=0e75b6&style=flat" alt="gauravnadkarni" /> </p>
+- **Advisory** : Integration strategy, technical feasibility, solution architecture and engineering guidance.
+- **Implementation** : Scoped delivery of system integrations, workflow automation and AI-enabled solutions.
+
+If you're working on an integration, modernizing an existing system or exploring practical AI adoption, you can reach me through my [website](https://gauravnadkarni.com) or [LinkedIn](https://www.linkedin.com/in/gauravnadkarni/).
